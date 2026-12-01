@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
